@@ -32,7 +32,7 @@
 		font-size: 0.95rem;
 		letter-spacing: 0.02em;
 		text-decoration: none;
-		border-bottom: 1px solid rgb(127 186 166 / 45%);
+		border-bottom: 1px solid rgb(77 110 78 / 45%);
 		padding-bottom: 0.12rem;
 	}
 

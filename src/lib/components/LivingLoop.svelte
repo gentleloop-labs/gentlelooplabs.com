@@ -26,9 +26,9 @@
 				y2="480"
 				gradientUnits="userSpaceOnUse"
 			>
-				<stop stop-color="#7fbaa6" />
-				<stop offset="0.55" stop-color="#9dcebf" />
-				<stop offset="1" stop-color="#d08a78" />
+				<stop stop-color="#789c79" />
+				<stop offset="0.55" stop-color="#5e845f" />
+				<stop offset="1" stop-color="#323843" />
 			</linearGradient>
 			<filter id="loop-glow" x="-8%" y="-8%" width="116%" height="116%">
 				<feGaussianBlur stdDeviation="6" result="blur" />
@@ -86,7 +86,7 @@
 
 	.echo {
 		fill: none;
-		stroke: rgb(127 186 166 / 22%);
+		stroke: rgb(120 156 121 / 35%);
 		stroke-width: 1.2;
 		opacity: 0;
 	}

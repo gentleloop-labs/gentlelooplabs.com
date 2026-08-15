@@ -1,14 +1,10 @@
 <script lang="ts">
-	/**
-	 * Official mark lives at /logo.svg.
-	 * Drop the real file over static/logo.svg when it arrives.
-	 */
-	let { size = 36 }: { size?: number } = $props();
+	let { size = 40 }: { size?: number } = $props();
 </script>
 
 <img
 	class="mark"
-	src="/logo.svg"
+	src="/logo.png"
 	alt=""
 	width={size}
 	height={size}

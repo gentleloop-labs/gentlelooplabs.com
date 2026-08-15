@@ -7,7 +7,7 @@
 	<div class="wrap inner">
 		<div class="brand-block">
 			<div class="lockup">
-				<Logo size={32} />
+				<Logo size={40} />
 				<p class="name">{site.name}</p>
 			</div>
 			<p class="tag">Companions for the inner weather.</p>
@@ -32,8 +32,8 @@
 <style>
 	.footer {
 		padding: 3rem 0 2.4rem;
-		border-top: 1px solid rgb(232 238 233 / 7%);
-		background: rgb(10 14 17 / 45%);
+		border-top: 1px solid rgb(50 56 67 / 8%);
+		background: var(--pool);
 	}
 
 	.inner {

@@ -1,7 +1,3 @@
-<script lang="ts">
-	import LivingLoop from '$lib/components/LivingLoop.svelte';
-</script>
-
 <section class="hero wrap" aria-labelledby="hero-title">
 	<div class="copy">
 		<p class="eyebrow">A studio for the inner weather</p>
@@ -16,8 +12,8 @@
 		<p class="aside">Small tools. Soft company. Yours to keep private.</p>
 		<a class="see" href="#work">See the work</a>
 	</div>
-	<div class="visual">
-		<LivingLoop />
+	<div class="visual" aria-hidden="true">
+		<img class="mark" src="/logo.png" alt="" width="979" height="1006" />
 	</div>
 </section>
 
@@ -47,7 +43,7 @@
 
 	.aside {
 		margin: 1.15rem 0 1.7rem;
-		color: var(--pulse);
+		color: var(--leaf-ink);
 		font-family: var(--font-display);
 		font-size: 1.15rem;
 		font-style: italic;
@@ -60,7 +56,7 @@
 		color: var(--moon);
 		font-size: 0.98rem;
 		text-decoration: none;
-		border-bottom: 1px solid rgb(127 186 166 / 45%);
+		border-bottom: 1px solid rgb(77 110 78 / 45%);
 		padding-bottom: 0.12rem;
 	}
 
@@ -75,23 +71,27 @@
 	}
 
 	.visual {
-		width: min(100%, 36rem);
+		display: grid;
+		place-items: center;
+		width: min(100%, 26rem);
 		max-width: 100%;
 		margin-inline: auto;
-		overflow: hidden;
-		opacity: 0.95;
+		padding: 1rem;
+	}
+
+	.mark {
+		width: min(100%, 22rem);
+		height: auto;
 	}
 
 	@media (min-width: 900px) {
 		.hero {
-			grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+			grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
 			align-items: center;
 		}
 
 		.visual {
 			width: 100%;
-			transform: scale(1.08);
-			transform-origin: center left;
 		}
 	}
 </style>

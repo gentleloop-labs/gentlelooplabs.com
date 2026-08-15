@@ -4,6 +4,8 @@ Studio website for [Gentleloop Labs](https://gentlelooplabs.com) — a small gro
 
 Built with [SvelteKit](https://svelte.dev/). The page is static.
 
+The palette follows the official mark: sage leaf `#789c79`, slate ring `#323843`, paper field.
+
 ## Run it
 
 ```sh
@@ -17,14 +19,11 @@ npm run build
 npm run preview
 ```
 
-## Replace the logo
+## Logo
 
-The mark is a placeholder.
+The served mark is [`static/logo.png`](static/logo.png) (transparent). The original file is [`logo.png`](logo.png) at the repo root.
 
-1. Drop the official file over [`static/logo.svg`](static/logo.svg).
-2. Update [`static/favicon.svg`](static/favicon.svg) if the mark should also be the favicon.
-
-If the real logo is a PNG, put it at `static/logo.png` and change the `src` in [`src/lib/components/Logo.svelte`](src/lib/components/Logo.svelte).
+Favicons are generated from the same mark: `static/favicon.png` and `static/apple-touch-icon.png`.
 
 ## Tone
 

@@ -1,16 +1,22 @@
 :root {
-	color-scheme: dark;
+	color-scheme: light;
 
-	--night: #10161b;
-	--pool: #162226;
-	--pond: #1c2c32;
-	--reed: #2a4348;
-	--fog: #a8bbb3;
-	--moon: #e6eee8;
-	--loop: #7fbaa6;
-	--loop-dim: #4d7a6d;
-	--pulse: #d08a78;
-	--pulse-dim: #9a5f52;
+	/* Pulled from the official mark: sage leaf + slate ring on paper. */
+	--leaf: #789c79;
+	--leaf-ink: #4d6e4e;
+	--slate: #323843;
+	--slate-soft: #414d4e;
+
+	--night: #f4f6f3;
+	--pool: #eef2ee;
+	--pond: #e4ebe4;
+	--reed: #c5d0c6;
+	--fog: #5c6668;
+	--moon: #323843;
+	--loop: #4d6e4e;
+	--loop-dim: #3e5940;
+	--pulse: #323843;
+	--pulse-dim: #414d4e;
 
 	--font-display: 'Newsreader', 'Iowan Old Style', 'Palatino Linotype', Palatino, serif;
 	--font-body: 'Atkinson Hyperlegible', 'Segoe UI', system-ui, sans-serif;
@@ -22,7 +28,7 @@
 	--section: clamp(4.5rem, 12vw, 8.5rem);
 
 	--ease: cubic-bezier(0.22, 1, 0.36, 1);
-	--shadow: 0 24px 60px rgb(8 12 14 / 35%);
+	--shadow: 0 18px 48px rgb(50 56 67 / 8%);
 }
 
 *,
@@ -60,8 +66,8 @@ body {
 	overflow-x: clip;
 	color: var(--moon);
 	background:
-		radial-gradient(1200px 640px at 80% -10%, rgb(127 186 166 / 14%), transparent 58%),
-		radial-gradient(900px 520px at -10% 20%, rgb(208 138 120 / 8%), transparent 50%), var(--night);
+		radial-gradient(1100px 560px at 88% -8%, rgb(120 156 121 / 18%), transparent 58%),
+		radial-gradient(800px 480px at -12% 18%, rgb(50 56 67 / 6%), transparent 52%), var(--night);
 	font-family: var(--font-body);
 	font-size: 1.0625rem;
 	line-height: 1.65;
@@ -76,7 +82,7 @@ body::before {
 	inset: 0;
 	pointer-events: none;
 	z-index: 80;
-	opacity: 0.045;
+	opacity: 0.035;
 	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
@@ -86,8 +92,8 @@ body::before {
 }
 
 ::selection {
-	background: rgb(127 186 166 / 28%);
-	color: var(--moon);
+	background: rgb(120 156 121 / 28%);
+	color: var(--slate);
 }
 
 img,
@@ -138,7 +144,7 @@ h3 {
 	top: 0.75rem;
 	z-index: 100;
 	padding: 0.55rem 0.85rem;
-	background: var(--moon);
+	background: var(--slate);
 	color: var(--night);
 	border-radius: 999px;
 	font-size: 0.9rem;

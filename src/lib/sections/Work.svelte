@@ -95,9 +95,9 @@
 		flex-direction: column;
 		min-height: 100%;
 		overflow: hidden;
-		border: 1px solid rgb(232 238 233 / 8%);
+		border: 1px solid rgb(50 56 67 / 10%);
 		border-radius: 1.35rem;
-		background: var(--pool);
+		background: #fbfcfb;
 		box-shadow: var(--shadow);
 	}
 
@@ -106,7 +106,7 @@
 		display: grid;
 		place-items: center;
 		min-height: 7.5rem;
-		color: rgb(127 186 166 / 70%);
+		color: rgb(77 110 78 / 70%);
 	}
 
 	.sky svg {
@@ -116,20 +116,20 @@
 
 	.room-patterns .sky {
 		background:
-			radial-gradient(circle at 20% 80%, rgb(127 186 166 / 10%), transparent 50%),
-			linear-gradient(180deg, #1a2b30, var(--pool));
+			radial-gradient(circle at 50% 70%, rgb(120 156 121 / 22%), transparent 55%),
+			linear-gradient(180deg, #e4eee4, #fbfcfb);
 	}
 
 	.room-glowe .sky {
 		background:
-			radial-gradient(circle at 50% 55%, rgb(196 176 232 / 28%), transparent 42%),
-			linear-gradient(180deg, #241e32, var(--pool));
+			radial-gradient(circle at 50% 55%, rgb(196 176 232 / 28%), transparent 46%),
+			linear-gradient(180deg, #ece7f4, #fbfcfb);
 	}
 
 	.room-kindling .sky {
 		background:
-			radial-gradient(circle at 50% 60%, rgb(232 140 80 / 22%), transparent 40%),
-			linear-gradient(180deg, #2a1d18, var(--pool));
+			radial-gradient(circle at 50% 60%, rgb(232 168 110 / 26%), transparent 44%),
+			linear-gradient(180deg, #f3ebe3, #fbfcfb);
 	}
 
 	.orb,
@@ -203,19 +203,19 @@
 	}
 
 	.primary {
-		color: var(--night) !important;
-		background: var(--loop);
+		color: #f4f6f3 !important;
+		background: var(--leaf-ink);
 		padding: 0.45rem 0.8rem;
 		border-radius: 999px;
 		font-weight: 700;
 	}
 
 	.primary:hover {
-		background: #93cbb8;
+		background: var(--loop-dim);
 	}
 
 	.room-patterns {
-		border-color: rgb(127 186 166 / 22%);
+		border-color: rgb(77 110 78 / 28%);
 	}
 
 	@media (min-width: 900px) {

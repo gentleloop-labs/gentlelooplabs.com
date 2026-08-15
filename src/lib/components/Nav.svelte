@@ -8,7 +8,7 @@
 <header class="nav">
 	<div class="wrap bar">
 		<a class="brand" href="/" aria-label={site.name}>
-			<Logo size={34} />
+			<Logo size={42} />
 			<span class="wordmark">
 				{site.shortName}<span class="labs"> Labs</span>
 			</span>
@@ -27,8 +27,8 @@
 		z-index: 40;
 		backdrop-filter: blur(16px);
 		-webkit-backdrop-filter: blur(16px);
-		background: rgb(16 22 27 / 72%);
-		border-bottom: 1px solid rgb(232 238 233 / 6%);
+		background: rgb(244 246 243 / 84%);
+		border-bottom: 1px solid rgb(50 56 67 / 8%);
 	}
 
 	.bar {

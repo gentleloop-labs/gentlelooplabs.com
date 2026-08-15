@@ -19,8 +19,8 @@
 
 <style>
 	.manifesto {
-		border-block: 1px solid rgb(232 238 233 / 6%);
-		background: linear-gradient(180deg, rgb(22 34 38 / 55%), rgb(16 22 27 / 0%));
+		border-block: 1px solid rgb(50 56 67 / 8%);
+		background: linear-gradient(180deg, rgb(120 156 121 / 10%), rgb(244 246 243 / 0%));
 	}
 
 	.section-title {
@@ -35,7 +35,7 @@
 
 	.rooms p {
 		padding-top: 0.85rem;
-		border-top: 1px solid rgb(127 186 166 / 22%);
+		border-top: 1px solid rgb(77 110 78 / 22%);
 		color: var(--fog);
 		font-family: var(--font-display);
 		font-size: clamp(1.2rem, 2.4vw, 1.55rem);
