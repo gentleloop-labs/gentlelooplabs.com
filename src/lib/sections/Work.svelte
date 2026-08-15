@@ -15,18 +15,7 @@
 	<div class="wrap rooms">
 		<article class="room room-patterns">
 			<div class="sky" aria-hidden="true">
-				<svg viewBox="0 0 280 110" fill="none">
-					<path
-						d="M78 58
-							C 78 28, 118 16, 154 28
-							C 196 42, 222 38, 214 62
-							C 206 88, 154 96, 118 86
-							C 88 78, 78 72, 78 58"
-						stroke="currentColor"
-						stroke-width="1.5"
-						stroke-linecap="round"
-					/>
-				</svg>
+				<img class="mark mark-tile" src="/work/patterns.png" alt="" width="1024" height="1024" />
 			</div>
 			<div class="body">
 				<p class="kicker">The thought that returns</p>
@@ -46,7 +35,7 @@
 
 		<article class="room room-glowe">
 			<div class="sky" aria-hidden="true">
-				<span class="orb"></span>
+				<img class="mark" src="/work/glowe.png" alt="" width="630" height="719" />
 			</div>
 			<div class="body">
 				<p class="kicker">The morning that needs a light</p>
@@ -61,7 +50,7 @@
 
 		<article class="room room-kindling">
 			<div class="sky" aria-hidden="true">
-				<span class="ember"></span>
+				<img class="mark mark-ember" src="/work/kindling.svg" alt="" width="200" height="240" />
 			</div>
 			<div class="body">
 				<p class="kicker">The task that will not start</p>
@@ -105,52 +94,43 @@
 		position: relative;
 		display: grid;
 		place-items: center;
-		min-height: 7.5rem;
-		color: rgb(77 110 78 / 70%);
+		min-height: 9.5rem;
+		padding: 1.4rem 1rem 0.4rem;
 	}
 
-	.sky svg {
-		width: 80%;
-		opacity: 0.85;
+	.mark {
+		width: auto;
+		height: 5.6rem;
+		object-fit: contain;
+	}
+
+	.mark-tile {
+		height: 5.2rem;
+		width: 5.2rem;
+		border-radius: 1.25rem;
+		box-shadow: 0 10px 24px rgb(20 16 8 / 16%);
+	}
+
+	.mark-ember {
+		height: 6.2rem;
 	}
 
 	.room-patterns .sky {
 		background:
-			radial-gradient(circle at 50% 70%, rgb(120 156 121 / 22%), transparent 55%),
-			linear-gradient(180deg, #e4eee4, #fbfcfb);
+			radial-gradient(circle at 50% 40%, rgb(255 215 0 / 26%), transparent 55%),
+			linear-gradient(180deg, #f4eed4, #fbfcfb);
 	}
 
 	.room-glowe .sky {
 		background:
-			radial-gradient(circle at 50% 55%, rgb(196 176 232 / 28%), transparent 46%),
+			radial-gradient(circle at 50% 45%, rgb(196 176 232 / 36%), transparent 50%),
 			linear-gradient(180deg, #ece7f4, #fbfcfb);
 	}
 
 	.room-kindling .sky {
 		background:
-			radial-gradient(circle at 50% 60%, rgb(232 168 110 / 26%), transparent 44%),
+			radial-gradient(circle at 50% 40%, rgb(232 112 58 / 24%), transparent 50%),
 			linear-gradient(180deg, #f3ebe3, #fbfcfb);
-	}
-
-	.orb,
-	.ember {
-		width: 3.4rem;
-		height: 3.4rem;
-		border-radius: 50%;
-	}
-
-	.orb {
-		background: radial-gradient(circle at 35% 30%, #f7f1ff, #b9a6e4 42%, #6d5aa8 78%);
-		box-shadow: 0 0 36px rgb(180 160 230 / 35%);
-	}
-
-	.ember {
-		width: 1.15rem;
-		height: 1.15rem;
-		background: radial-gradient(circle at 35% 30%, #ffe7b0, #e07a3a 60%, #8a3518);
-		box-shadow:
-			0 0 22px rgb(224 122 58 / 55%),
-			0 0 2px #ffd89a;
 	}
 
 	.body {
@@ -215,7 +195,7 @@
 	}
 
 	.room-patterns {
-		border-color: rgb(77 110 78 / 28%);
+		border-color: rgb(200 170 20 / 28%);
 	}
 
 	@media (min-width: 900px) {

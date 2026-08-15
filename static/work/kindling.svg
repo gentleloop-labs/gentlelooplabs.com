@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" fill="none" role="img" aria-label="Kindling">
+	<title>Kindling</title>
+	<defs>
+		<radialGradient id="kindling-body" cx="50%" cy="72%" r="72%">
+			<stop offset="0%" stop-color="#f7c85f" />
+			<stop offset="48%" stop-color="#e8703a" />
+			<stop offset="100%" stop-color="#bf4318" />
+		</radialGradient>
+		<radialGradient id="kindling-aura" cx="50%" cy="50%" r="50%">
+			<stop offset="0%" stop-color="#e8703a" stop-opacity="0.5" />
+			<stop offset="60%" stop-color="#e8703a" stop-opacity="0.14" />
+			<stop offset="100%" stop-color="#e8703a" stop-opacity="0" />
+		</radialGradient>
+	</defs>
+	<circle cx="100" cy="132" r="98" fill="url(#kindling-aura)" />
+	<g>
+		<path
+			fill="url(#kindling-body)"
+			d="M104 16 C108 50 130 62 145 83 C164 107 167 143 149 170 C133 195 116 207 99 207 C82 207 65 195 50 170 C33 143 37 105 57 81 C74 60 98 52 104 16 Z"
+		/>
+		<path
+			d="M63 100 C73 79 90 64 99 44"
+			stroke="#fff"
+			stroke-width="11"
+			stroke-linecap="round"
+			opacity="0.2"
+		/>
+		<ellipse cx="60" cy="161" rx="11" ry="6.5" fill="#bf4318" opacity="0.28" />
+		<ellipse cx="142" cy="161" rx="11" ry="6.5" fill="#bf4318" opacity="0.28" />
+		<circle cx="79" cy="140" r="8.5" fill="#2b2420" />
+		<circle cx="122" cy="140" r="8.5" fill="#2b2420" />
+		<circle cx="82" cy="137" r="2.7" fill="#fff" opacity="0.9" />
+		<circle cx="125" cy="137" r="2.7" fill="#fff" opacity="0.9" />
+		<path
+			d="M86 160 Q100.5 175 115 160"
+			stroke="#2b2420"
+			stroke-width="6.5"
+			stroke-linecap="round"
+		/>
+	</g>
+</svg>
