@@ -4,28 +4,30 @@
 </script>
 
 <footer class="footer">
-	<div class="wrap inner">
-		<div class="brand-block">
-			<div class="lockup">
-				<Logo size={40} />
-				<p class="name">{site.name}</p>
+	<div class="wrap">
+		<div class="top">
+			<div class="brand-block">
+				<div class="lockup">
+					<Logo size={40} />
+					<p class="name">{site.name}</p>
+				</div>
+				<p class="tag">Companions for the inner weather.</p>
 			</div>
-			<p class="tag">Companions for the inner weather.</p>
+			<nav aria-label="Footer">
+				<a href="/#work">Work</a>
+				<a href="/#studio">Studio</a>
+				<a href="/privacy">Privacy</a>
+				<a href={site.github} rel="noreferrer">GitHub</a>
+				<a href="mailto:{site.email}">{site.email}</a>
+			</nav>
 		</div>
-		<nav aria-label="Footer">
-			<a href="/#work">Work</a>
-			<a href="/#studio">Studio</a>
-			<a href="/privacy">Privacy</a>
-			<a href={site.github} rel="noreferrer">GitHub</a>
-			<a href="mailto:{site.email}">{site.email}</a>
-		</nav>
-	</div>
-	<div class="wrap note">
-		<p>
-			Our apps are for personal reflection and self-tracking. They do not diagnose, treat, prevent,
-			or cure any condition, and they are not a replacement for care from a qualified clinician.
-		</p>
-		<p class="copy">© {new Date().getFullYear()} {site.name}</p>
+		<div class="legal">
+			<p>
+				Our apps are for personal reflection and self-tracking. They do not diagnose, treat, prevent,
+				or cure any condition, and they are not a replacement for care from a qualified clinician.
+			</p>
+			<p class="copy">© {new Date().getFullYear()} {site.name}</p>
+		</div>
 	</div>
 </footer>
 
@@ -36,12 +38,12 @@
 		background: var(--pool);
 	}
 
-	.inner {
+	.top {
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: space-between;
+		align-items: flex-start;
 		gap: 1.75rem 2.5rem;
-		margin-bottom: 2rem;
 	}
 
 	.lockup {
@@ -78,17 +80,30 @@
 		color: var(--moon);
 	}
 
-	.note {
+	.legal {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		align-items: flex-end;
+		gap: 0.85rem 2rem;
+		margin-top: 2rem;
+		padding-top: 1.35rem;
+		border-top: 1px solid rgb(50 56 67 / 8%);
 		color: var(--fog);
 		font-size: 0.86rem;
 		line-height: 1.55;
-		max-width: 46rem;
+	}
+
+	.legal p:first-child {
+		flex: 1 1 18rem;
+		max-width: 42rem;
 	}
 
 	.copy {
-		margin-top: 0.85rem;
+		margin: 0;
 		font-family: var(--font-mono);
 		font-size: 0.72rem;
 		letter-spacing: 0.04em;
+		white-space: nowrap;
 	}
 </style>
