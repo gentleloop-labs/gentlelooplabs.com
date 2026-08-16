@@ -19,6 +19,8 @@ npm run build
 npm run preview
 ```
 
+On Vercel, the project must publish the static `build/` folder (`vercel.json` sets this). Leave the framework preset blank / Other, not the SvelteKit preset, or Vercel will look for adapter-vercel output that this repo does not produce.
+
 ## Logo
 
 The served mark is [`static/logo.png`](static/logo.png) (transparent). The original file is [`logo.png`](logo.png) at the repo root.
