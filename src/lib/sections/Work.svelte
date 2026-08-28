@@ -103,21 +103,17 @@
 	}
 
 	.mark {
-		width: auto;
-		height: 5.6rem;
+		width: 5.2rem;
+		height: 5.2rem;
 		object-fit: contain;
 	}
 
 	.mark-tile {
-		height: 5.2rem;
-		width: 5.2rem;
 		border-radius: 1.25rem;
 		box-shadow: 0 10px 24px rgb(20 16 8 / 16%);
 	}
 
 	.mark-kindling {
-		width: 6.2rem;
-		height: 6.2rem;
 		border-radius: 1.25rem;
 		box-shadow: 0 10px 24px rgb(71 35 18 / 16%);
 	}
