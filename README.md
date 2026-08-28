@@ -29,4 +29,4 @@ Favicons are generated from the same mark: `static/favicon.png` and `static/appl
 
 ## Tone
 
-The work is named, but shipping status is not. Patterns is the room you can walk into. Glowe and Kindling are present without a countdown or a “coming soon” banner.
+The work is named without countdowns or “coming soon” banners. Patterns and Glowe are rooms you can walk into; Kindling is still taking shape.

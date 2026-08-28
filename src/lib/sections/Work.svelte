@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { patterns } from '$lib/data/site';
+	import { glowe, patterns } from '$lib/data/site';
 </script>
 
 <section class="section" id="work" aria-labelledby="work-title">
@@ -7,7 +7,7 @@
 		<p class="eyebrow">What we are making</p>
 		<h2 id="work-title" class="section-title">Three rooms in the same house.</h2>
 		<p class="lede">
-			Each app is a different hour of the same care. One is already in your pocket. The others are
+			Each app is a different hour of the same care. Two are already in your pocket. Another is
 			still arriving.
 		</p>
 	</div>
@@ -44,13 +44,17 @@
 					One small, warm practice a day. Not an endless feed of cards — a single ritual of
 					reflecting, affirming, and letting a little light gather.
 				</p>
-				<p class="status">Finding its way to you.</p>
+				<p class="status">In your pocket.</p>
+				<div class="actions">
+					<a class="primary" href={glowe.url}>Open Glowe</a>
+					<a href={glowe.ios}>App Store</a>
+				</div>
 			</div>
 		</article>
 
 		<article class="room room-kindling">
 			<div class="sky" aria-hidden="true">
-				<img class="mark mark-ember" src="/work/kindling.svg" alt="" width="200" height="240" />
+				<img class="mark mark-kindling" src="/work/kindling.png" alt="" width="512" height="512" />
 			</div>
 			<div class="body">
 				<p class="kicker">The task that will not start</p>
@@ -111,8 +115,11 @@
 		box-shadow: 0 10px 24px rgb(20 16 8 / 16%);
 	}
 
-	.mark-ember {
+	.mark-kindling {
+		width: 6.2rem;
 		height: 6.2rem;
+		border-radius: 1.25rem;
+		box-shadow: 0 10px 24px rgb(71 35 18 / 16%);
 	}
 
 	.room-patterns .sky {
@@ -170,12 +177,16 @@
 		flex-wrap: wrap;
 		gap: 0.55rem 0.9rem;
 		align-items: center;
+		justify-content: space-between;
 	}
 
 	.actions a {
 		color: var(--fog);
 		font-size: 0.92rem;
-		text-decoration: none;
+		text-decoration-line: underline;
+		text-decoration-color: rgb(77 110 78 / 45%);
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.22rem;
 	}
 
 	.actions a:hover {
@@ -188,6 +199,7 @@
 		padding: 0.45rem 0.8rem;
 		border-radius: 999px;
 		font-weight: 700;
+		text-decoration: none !important;
 	}
 
 	.primary:hover {

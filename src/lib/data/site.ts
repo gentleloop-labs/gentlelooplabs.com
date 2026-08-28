@@ -16,3 +16,9 @@ export const patterns = {
 	ios: 'https://apps.apple.com/us/app/patterns-ocd-journaling/id6762611172',
 	play: 'https://play.google.com/store/apps/details?id=com.maskedsyntax.patterns'
 } as const;
+
+export const glowe = {
+	name: 'Glowe',
+	url: 'https://getglowe.app/',
+	ios: 'https://apps.apple.com/us/app/glowe-daily-affirmations/id6794949733'
+} as const;
