@@ -18,13 +18,16 @@
 				<a href="/#studio">Studio</a>
 				<a href="/privacy">Privacy</a>
 				<a href={site.github} rel="noreferrer">GitHub</a>
+				<a href={site.instagram} rel="noreferrer">Instagram</a>
+				<a href={site.x} rel="noreferrer" aria-label="Gentleloop Labs on X">X</a>
 				<a href="mailto:{site.email}">{site.email}</a>
 			</nav>
 		</div>
 		<div class="legal">
 			<p>
-				Our apps are for personal reflection and self-tracking. They do not diagnose, treat, prevent,
-				or cure any condition, and they are not a replacement for care from a qualified clinician.
+				Our apps are for personal reflection and self-tracking. They do not diagnose, treat,
+				prevent, or cure any condition, and they are not a replacement for care from a qualified
+				clinician.
 			</p>
 			<p class="copy">© {new Date().getFullYear()} {site.name}</p>
 		</div>

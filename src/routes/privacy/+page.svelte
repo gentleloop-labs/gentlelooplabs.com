@@ -4,7 +4,7 @@
 </script>
 
 <Seo
-	title="Privacy — {site.name}"
+	title="Privacy | {site.name}"
 	description="How Gentleloop Labs treats information on this website."
 	path="/privacy"
 />

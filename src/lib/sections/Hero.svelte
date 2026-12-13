@@ -6,8 +6,8 @@
 			<span class="italic ink-loop">that live in us.</span>
 		</h1>
 		<p class="lede">
-			We make mobile companions for mental health — the thought that returns, the morning that needs
-			a light, the task that will not start.
+			We make mobile companions for mental health: the thought that returns, the morning that needs
+			a light, the places you do not want to lose.
 		</p>
 		<p class="aside">Small tools. Soft company. Yours to keep private.</p>
 		<a class="see" href="#work">See the work</a>

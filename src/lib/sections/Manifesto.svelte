@@ -8,7 +8,7 @@
 		<div class="rooms">
 			<p>Room to notice a thought without obeying it.</p>
 			<p>Room to say one kind sentence to yourself.</p>
-			<p>Room to begin the thing you have been circling.</p>
+			<p>Room to keep the places that made you.</p>
 		</div>
 		<p class="close">
 			That is the work. Not more pressure. Not another score. Just a place to stay with yourself
